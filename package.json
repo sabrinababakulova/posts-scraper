@@ -1,0 +1,12 @@
+{
+  "name": "linkedin-top-posts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scrape": "bun src/scrape.ts"
+  },
+  "dependencies": {
+    "puppeteer": "^23.11.0"
+  }
+}
